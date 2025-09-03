@@ -1,6 +1,3 @@
-# 使用範例
-[(English version)](EXAMPLE-EN.md)
-
 ## 目錄
 - [建立 Blockchain network](#建立-blockchain-network)
 - [部署 Chaincode](#部署-chaincode)
